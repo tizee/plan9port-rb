@@ -3,8 +3,8 @@ class Plan9port < Formula
   desc "Plan 9 from User Space (aka plan9port) is a port of many Plan 9 programs from their native Plan 9 environment to Unix-like operating systems. "
   homepage "https://9fans.github.io/plan9port/"
   head "https://github.com/9fans/plan9port.git", branch: "master"
-  url "https://github.com/9fans/plan9port/archive/1f1396913fb5372408f442ed26933f5ae4b399cd.zip"
-  version "2026-11-03-1f139691"
+  url "https://github.com/9fans/plan9port/archive/5eb5c9fab5b89313c0ccc53e0fe48bddeb9fd33e.zip"
+  version "2026-12-26-5eb5c9fa"
 
   def install
     # 1. build with plan9port script
