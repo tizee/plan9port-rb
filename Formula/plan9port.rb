@@ -4,7 +4,7 @@ class Plan9port < Formula
   homepage "https://9fans.github.io/plan9port/"
   head "https://github.com/9fans/plan9port.git", branch: "master"
   url "https://github.com/9fans/plan9port/archive/5eb5c9fab5b89313c0ccc53e0fe48bddeb9fd33e.zip"
-  version "2026-12-29-5eb5c9fa"
+  version "2026-12-30-5eb5c9fa"
 
   def install
     # 1. build with plan9port script
